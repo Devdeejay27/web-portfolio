@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chukwudumeje Obieli | AI Automation Engineer</title>
+  <meta name="description" content="AI Automation Engineer and Flutter Developer. I build intelligent workflows that eliminate repetition and mobile apps that scale.">
+  <meta property="og:title" content="Chukwudumeje Obieli | AI Automation Engineer">
+  <meta property="og:description" content="AI Automation Engineer and Flutter Developer. Building intelligent workflows and mobile apps that scale."  >
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- // nav -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Dumeje<span class="accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="https://calendly.com/dumobieli/let-s-discuss-automation" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-cta">Book a Call</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="nav-mobile">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://calendly.com/dumobieli/let-s-discuss-automation" target="_blank" rel="noopener" class="mobile-cta">Book a Call</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- // hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="availability-badge">
+          <span class="pulse-dot"></span>
+          Available for Projects
+        </div>
+        <h1 class="hero-heading">
+          I Build AI Systems<br>
+          That Eliminate<br>
+          <span class="accent-text">Repetition.</span>
+        </h1>
+        <p class="hero-sub">
+          AI Automation Engineer &amp; Flutter Developer.
+          I design intelligent workflows that scale your operations and build
+          mobile apps that perform reliably in production.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://calendly.com/dumobieli/let-s-discuss-automation" target="_blank" rel="noopener" class="btn btn-primary">Book a Call</a>
+          <a href="#projects" class="btn btn-ghost">View My Work <span class="arrow-right">&#8594;</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="workflow-card">
+          <div class="wf-header">
+            <span class="wf-dot red"></span>
+            <span class="wf-dot amber"></span>
+            <span class="wf-dot green"></span>
+            <span class="wf-title">automation_workflow.json</span>
+          </div>
+          <div class="wf-body">
+            <div class="wf-row">
+              <div class="wf-node trigger">Webhook</div>
+              <div class="wf-line"></div>
+              <div class="wf-node ai">AI Agent</div>
+              <div class="wf-line"></div>
+              <div class="wf-node router">Router</div>
+            </div>
+            <div class="wf-branch-wrap">
+              <div class="wf-branch-line"></div>
+              <div class="wf-branches">
+                <div class="wf-row branch-row">
+                  <div class="wf-node action">Email</div>
+                  <div class="wf-line short"></div>
+                  <div class="wf-node db">Update DB</div>
+                </div>
+                <div class="wf-row branch-row">
+                  <div class="wf-node notify">Notify</div>
+                  <div class="wf-line short"></div>
+                  <div class="wf-node done">Complete</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-footer">
+            <span class="status-dot"></span>
+            Workflow running&hellip;
+            <span class="wf-counter">14 executions today</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- // stats -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">25%</span>
+          <span class="stat-label">Productivity Boost</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">30+</span>
+          <span class="stat-label">Critical Bugs Resolved</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Design Consistency</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- // about -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-col">
+          <div class="about-img-wrap">
+            <img
+              src="assets/img/profile.png"
+              alt="Chukwudumeje Obieli"
+              class="about-img"
+              onerror="this.style.display='none'; document.getElementById('about-initials').style.display='flex';"
+            >
+            <div class="about-initials" id="about-initials">CO</div>
+          </div>
+        </div>
+        <div class="about-text-col reveal">
+          <p class="section-label">About Me</p>
+          <h2 class="section-heading">Turning Complex Problems<br>Into Seamless Systems</h2>
+          <p class="about-body">
+            I'm Chukwudumeje Obieli, an AI Automation Engineer and Flutter Developer. Trained in Chemical Engineering at the University of Lagos, I approach software the same way engineers approach process design: map the system, remove the bottlenecks, and build for reliability at scale.
+          </p>
+          <p class="about-body">
+            Professionally, I've delivered 10+ business process automation systems and contributed to cross-platform mobile apps used in production. I specialize in eliminating the repetitive work that slows teams down, from lead generation pipelines and content workflows to AI-powered voice agents that handle customers around the clock.
+          </p>
+          <div class="about-facts">
+            <div class="fact-item">
+              <svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>Chemical Engineering, University of Lagos</span>
+            </div>
+            <div class="fact-item">
+              <svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+              <span>Open to remote roles &amp; freelance automation projects</span>
+            </div>
+          </div>
+          <div class="about-ctas">
+            <a href="https://drive.google.com/file/d/1Udq2SbMnDC9lDB1tCs3wG5KCzItHDGSE/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-outline">Download CV</a>
+            <a href="http://linkedin.com/in/chukwudumeje-obieli-526a8b217" target="_blank" rel="noopener" class="btn-text-link">LinkedIn &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- // services -->
+  <section class="services section section-alt" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What I Do</p>
+        <h2 class="section-heading">Services</h2>
+        <p class="section-sub">From intelligent automation systems to production-grade mobile apps, I build solutions that work reliably at scale.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3>AI Workflow Automation</h3>
+          <p>End-to-end business process automation using n8n, Make, and custom APIs. I design systems that eliminate manual, repetitive tasks and run themselves, only requiring human input where it truly matters.</p>
+          <div class="tag-row">
+            <span class="tag">n8n</span><span class="tag">Make</span><span class="tag">OpenAI</span><span class="tag">Airtable</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </div>
+          <h3>Voice AI Agents</h3>
+          <p>Intelligent voice-based customer support agents built with VAPI that handle inquiries, escalations, and appointment scheduling 24/7, using RAG to search company knowledge bases and respond naturally.</p>
+          <div class="tag-row">
+            <span class="tag">VAPI</span><span class="tag">OpenAI</span><span class="tag">Supabase</span><span class="tag">RAG</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Lead Gen &amp; Outreach Automation</h3>
+          <p>Automated lead sourcing, data enrichment, and personalized multi-step cold email and LinkedIn sequences; your sales pipeline running on autopilot while you focus on closing.</p>
+          <div class="tag-row">
+            <span class="tag">Apify</span><span class="tag">n8n</span><span class="tag">OpenAI</span><span class="tag">Gmail</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>Cross-platform Flutter applications with clean architecture, real-time Firebase integration, and performance-optimized UIs that work seamlessly on both Android and iOS.</p>
+          <div class="tag-row">
+            <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Firebase</span><span class="tag">REST APIs</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- // projects -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">My Work</p>
+        <h2 class="section-heading">Featured Projects</h2>
+        <p class="section-sub">A selection of automation systems and mobile applications I've designed and built.</p>
+      </div>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI Automation</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+      <div class="projects-grid">
+
+        <!-- voice agent -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-voice-agent.png" alt="Voice-Based Customer Support Agent, n8n workflow" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/Voice-Based-Customer-Support-Agent-34182903d95f802d81c3cbb44288052e" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">AI Automation</span>
+            <h3>Voice-Based Customer Support Agent</h3>
+            <p>A 24/7 intelligent voice agent that uses RAG to search approved company documents and responds naturally to customers via VAPI. Handles escalations, appointment scheduling, and interaction logging automatically.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">VAPI</span>
+              <span class="tag tag-accent">n8n</span>
+              <span class="tag tag-accent">OpenAI</span>
+              <span class="tag tag-accent">Supabase</span>
+              <span class="tag tag-accent">RAG</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/Voice-Based-Customer-Support-Agent-34182903d95f802d81c3cbb44288052e" target="_blank" rel="noopener" class="project-link">Full Case Study &#8594;</a>
+          </div>
+        </div>
+
+        <!-- content gen -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-content-gen.png" alt="AI Content Generation and Publishing Pipeline, n8n workflow" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Content-Generation-Publishing-Automation-29582903d95f83f7906b0167e590fd15" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">AI Automation</span>
+            <h3>AI Content Generation &amp; Publishing Pipeline</h3>
+            <p>An end-to-end content workflow that takes a raw idea or URL, scrapes and summarizes source material, generates 3 SEO-optimized article drafts, quality-checks them with AI, then publishes across LinkedIn, Slack, and email on a set schedule.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">n8n</span>
+              <span class="tag tag-accent">Firecrawl</span>
+              <span class="tag tag-accent">OpenAI</span>
+              <span class="tag tag-accent">Antigravity</span>
+              <span class="tag tag-accent">LinkedIn</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Content-Generation-Publishing-Automation-29582903d95f83f7906b0167e590fd15" target="_blank" rel="noopener" class="project-link">Full Case Study &#8594;</a>
+          </div>
+        </div>
+
+        <!-- lead gen -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-lead-gen.png" alt="Lead Generation and Outreach Automation, n8n workflow" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Lead-Generation-Outreach-Automation-System-3af82903d95f82459c7a013d815f4142" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">AI Automation</span>
+            <h3>Lead Generation &amp; Outreach Automation</h3>
+            <p>A fully automated lead pipeline that sources targeted leads by job title and location, enriches their profiles, generates personalized 3-step cold email and LinkedIn sequences, and tracks all outreach activity in a CRM.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">n8n</span>
+              <span class="tag tag-accent">Apify</span>
+              <span class="tag tag-accent">OpenAI</span>
+              <span class="tag tag-accent">Gmail</span>
+              <span class="tag tag-accent">LinkedIn</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Lead-Generation-Outreach-Automation-System-3af82903d95f82459c7a013d815f4142" target="_blank" rel="noopener" class="project-link">Full Case Study &#8594;</a>
+          </div>
+        </div>
+
+        <!-- proposal gen -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-proposal.png" alt="Proposal Generation and Delivery Automation, n8n workflow" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Proposal-Generation-Delivery-Automation-4cf82903d95f82cf817d01ab84080697" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">AI Automation</span>
+            <h3>Proposal Generation &amp; Delivery Automation</h3>
+            <p>Converts quick post-meeting notes into professional, client-ready proposals automatically. Routes them through an internal approval workflow, then delivers approved documents directly to clients via email. No manual drafting needed.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">n8n</span>
+              <span class="tag tag-accent">OpenAI</span>
+              <span class="tag tag-accent">Google Drive</span>
+              <span class="tag tag-accent">Gmail</span>
+              <span class="tag tag-accent">Airtable</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Proposal-Generation-Delivery-Automation-4cf82903d95f82cf817d01ab84080697" target="_blank" rel="noopener" class="project-link">Full Case Study &#8594;</a>
+          </div>
+        </div>
+
+        <!-- business dashboard -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-dashboard.png" alt="Business Intelligence Dashboard Automation, Make workflow" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Reporting-Dashboard-Automation-b8382903d95f8334953601477f96fc1a" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">AI Automation</span>
+            <h3>Business Intelligence Dashboard Automation</h3>
+            <p>Aggregates live data from Sales, Project Delivery, and People Operations departments, then automatically maintains and updates monthly and annual performance metrics dashboards, giving management a real-time view without any manual data entry.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">Make</span>
+              <span class="tag tag-accent">Airtable</span>
+              <span class="tag tag-accent">Google Sheets</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Reporting-Dashboard-Automation-b8382903d95f8334953601477f96fc1a" target="_blank" rel="noopener" class="project-link">Full Case Study &#8594;</a>
+          </div>
+        </div>
+
+        <!-- email automation -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-email-doc.png" alt="AI Email and Document Processing Automation, Make workflow" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Invoice-Inbox-Automation-33a82903d95f80f0863ac53c34d25be4" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">AI Automation</span>
+            <h3>AI Email &amp; Document Processing Automation</h3>
+            <p>An intelligent email management system that monitors incoming Gmail messages, uses OpenAI to classify and process content, extracts data from PDF invoices using AI parsing, routes records to Google Sheets, and automatically labels and archives emails by category.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">Make</span>
+              <span class="tag tag-accent">OpenAI</span>
+              <span class="tag tag-accent">Gmail</span>
+              <span class="tag tag-accent">Google Sheets</span>
+              <span class="tag tag-accent">PDF.co</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/AI-Powered-Invoice-Inbox-Automation-33a82903d95f80f0863ac53c34d25be4" target="_blank" rel="noopener" class="project-link">Full Case Study &#8594;</a>
+          </div>
+        </div>
+
+        <!-- retale -->
+        <div class="project-card reveal" data-category="mobile">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-retale.jpg" alt="E-commerce App Retale screenshot" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/Shopping-App-Retale-2a982903d95f81f89666dd10c5861173" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">Mobile App</span>
+            <h3>E-commerce App(Retale)</h3>
+            <p>A cross-platform retail application built with Flutter featuring complex state management via Provider, dynamic cart logic, image processing widgets, and a modular UI architecture designed for smooth retail interactions.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">Flutter</span>
+              <span class="tag tag-accent">Dart</span>
+              <span class="tag tag-accent">Provider</span>
+              <span class="tag tag-accent">Firebase</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/Shopping-App-Retale-2a982903d95f81f89666dd10c5861173" target="_blank" rel="noopener" class="project-link">View Project &#8594;</a>
+          </div>
+        </div>
+
+        <!-- vibes -->
+        <div class="project-card reveal" data-category="mobile">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-vibes.jpg" alt="Vibes Music Player App screenshot" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/Music-Player-App-Vibes-2a982903d95f812a88caf9287b9fe1cc" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">Mobile App</span>
+            <h3>Music Player App(Vibes)</h3>
+            <p>Designed a music player app that displays a playlist of available songs, lets users select a track and view its cover art, and supports full playback controls including play, pause, previous/next track, and a seek bar for precise navigation. Built with a neumorphism UI style throughout.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">Flutter</span>
+              <span class="tag tag-accent">Dart</span>
+              <span class="tag tag-accent">Neumorphism UI</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/Music-Player-App-Vibes-2a982903d95f812a88caf9287b9fe1cc" target="_blank" rel="noopener" class="project-link">View Project &#8594;</a>
+          </div>
+        </div>
+
+        <!-- habitude -->
+        <div class="project-card reveal" data-category="mobile">
+          <div class="project-img-wrap">
+            <img src="assets/img/project-habitude.png" alt="Habitude Habit Tracker App screenshot" class="project-img" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://aspiring-makeup-4ff.notion.site/Habit-Tracker-App-Habitude-2a982903d95f815ea102f89cb8ba8307" target="_blank" rel="noopener" class="overlay-btn">View Project &#8599;</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">Mobile App</span>
+            <h3>Habit Tracker App(Habitude)</h3>
+            <p>Developed a habit tracking app that lets users add, edit, and delete daily habits, tick off completed habits to track progress, and visualise consistency through an integrated heat map calendar that highlights high-activity days at a glance.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">Flutter</span>
+              <span class="tag tag-accent">Dart</span>
+              <span class="tag tag-accent">Heat Map</span>
+            </div>
+            <a href="https://aspiring-makeup-4ff.notion.site/Habit-Tracker-App-Habitude-2a982903d95f815ea102f89cb8ba8307" target="_blank" rel="noopener" class="project-link">View Project &#8594;</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- // stack -->
+  <section class="stack-section section section-alt" id="stack">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Tools &amp; Technologies</p>
+        <h2 class="section-heading">My Stack</h2>
+      </div>
+      <div class="stack-groups">
+
+        <div class="stack-group reveal">
+          <h4 class="stack-group-label">AI &amp; Automation</h4>
+          <div class="stack-items">
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" loading="lazy"><span>n8n</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/make/6D00CC" alt="Make" loading="lazy"><span>Make</span></div>
+            <div class="stack-item"><img src="assets/img/logo-openai.png" alt="OpenAI" loading="lazy"><span>OpenAI</span></div>
+            <div class="stack-item"><img src="assets/img/logo-claude.png" alt="Claude" loading="lazy"><span>Claude</span></div>
+            <div class="stack-item"><img src="assets/img/logo-claudecode.png" alt="Claude Code" loading="lazy"><span>Claude Code</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/airtable/18BFFF" alt="Airtable" loading="lazy"><span>Airtable</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" alt="Supabase" loading="lazy"><span>Supabase</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets" loading="lazy"><span>Google Sheets</span></div>
+            <div class="stack-item"><img src="assets/img/logo-apify.png" alt="Apify" loading="lazy"><span>Apify</span></div>
+            <div class="stack-item"><img src="assets/img/logo-firecrawl.png" alt="Firecrawl" loading="lazy"><span>Firecrawl</span></div>
+            <div class="stack-item"><span class="text-badge">BNC</span><span>Bouncer</span></div>
+            <div class="stack-item"><img src="assets/img/logo-antigravity.png" alt="Antigravity" loading="lazy"><span>Antigravity</span></div>
+          </div>
+        </div>
+
+        <div class="stack-group reveal">
+          <h4 class="stack-group-label">Mobile Development</h4>
+          <div class="stack-items">
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/flutter/54C5F8" alt="Flutter" loading="lazy"><span>Flutter</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/dart/0175C2" alt="Dart" loading="lazy"><span>Dart</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/firebase/FFCA28" alt="Firebase" loading="lazy"><span>Firebase</span></div>
+            <div class="stack-item"><img src="assets/img/logo-riverpod.png" alt="Riverpod" loading="lazy"><span>Riverpod</span></div>
+            <div class="stack-item"><img src="assets/img/logo-bloc.svg" alt="Bloc" loading="lazy" style="width:30px;height:30px"><span>Bloc</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/androidstudio/3DDC84" alt="Android Studio" loading="lazy"><span>Android Studio</span></div>
+          </div>
+        </div>
+
+        <div class="stack-group reveal">
+          <h4 class="stack-group-label">Languages &amp; Engineering</h4>
+          <div class="stack-items">
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" loading="lazy"><span>JavaScript</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" loading="lazy"><span>Python</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/sqlite/003B57" alt="SQLite" loading="lazy"><span>SQL</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" loading="lazy"><span>GitHub</span></div>
+            <div class="stack-item"><img src="assets/img/logo-vscode.png" alt="VS Code" loading="lazy"><span>VS Code</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- // experience -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Background</p>
+        <h2 class="section-heading">Experience &amp; Education</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="tl-head">
+              <h3>AI Automation Specialist</h3>
+              <span class="tl-badge current">Current</span>
+            </div>
+            <p class="tl-org">Remote, Freelance</p>
+            <ul class="tl-list">
+              <li>Delivered 10+ business process automation projects focused on secure, scalable architecture</li>
+              <li>Designed workflows that eliminated repetition and boosted employee productivity by 25%</li>
+              <li>Engineered systems that require human approval only for proposals, content, and lead generation</li>
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="tl-head">
+              <h3>Junior Mobile App Developer (Flutter)</h3>
+            </div>
+            <p class="tl-org">Bright Fellowship Inc., New York, USA (Remote)</p>
+            <ul class="tl-list">
+              <li>Developed and replicated 10+ high-fidelity Flutter screens with 100% design consistency</li>
+              <li>Improved app stability by 30% through code reviews, debugging, and rigorous unit testing</li>
+              <li>Optimized feature usability by 15% through iterative feedback with designers and engineers</li>
+              <li>Resolved 30+ critical bugs through performance optimization and QA processes</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="tl-head">
+              <h3>Freelance Mobile Developer (Flutter &amp; Dart)</h3>
+            </div>
+            <p class="tl-org">Freelance</p>
+            <ul class="tl-list">
+              <li>Delivered 10+ cross-platform (Android/iOS) projects with secure, resilient architecture</li>
+              <li>Increased app execution speed by 25% through targeted performance enhancements</li>
+              <li>Managed version control and collaborative pull requests via GitHub</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker edu-marker"></div>
+          <div class="timeline-content">
+            <div class="tl-head">
+              <h3>B.Sc. Chemical Engineering</h3>
+            </div>
+            <p class="tl-org">University of Lagos</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="certifications reveal">
+        <h4 class="stack-group-label">Certifications</h4>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <p class="cert-title">Mobile Application Development</p>
+              <p class="cert-sub">Specialized in Dart &amp; Flutter</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <div>
+              <p class="cert-title">AI Automation Specialist</p>
+              <p class="cert-sub">Make &amp; n8n, Sourcing Sprint</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- // contact -->
+  <section class="contact section section-alt" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-text reveal">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-heading">Let's Build Something<br><span class="accent-text">That Works.</span></h2>
+          <p class="contact-sub">Have a workflow to automate, an app to build, or just want to explore what's possible? I'd love to hear about it.</p>
+          <a href="https://calendly.com/dumobieli/let-s-discuss-automation" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Book a Free Discovery Call</a>
+        </div>
+        <div class="contact-links reveal">
+
+          <a href="mailto:dum_obieli@yahoo.com" class="contact-link">
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">Email</span>
+              <span class="cl-value">dum_obieli@yahoo.com</span>
+            </div>
+          </a>
+
+          <a href="http://linkedin.com/in/chukwudumeje-obieli-526a8b217" target="_blank" rel="noopener" class="contact-link">
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">LinkedIn</span>
+              <span class="cl-value">chukwudumeje-obieli</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/Devdeejay27" target="_blank" rel="noopener" class="contact-link">
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">GitHub</span>
+              <span class="cl-value">Devdeejay27</span>
+            </div>
+          </a>
+
+          <a href="https://calendly.com/dumobieli/let-s-discuss-automation" target="_blank" rel="noopener" class="contact-link">
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">Calendly</span>
+              <span class="cl-value">Book a discovery call</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- // footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-logo">Dumeje<span class="accent">.</span></p>
+        <p class="footer-copy">&copy; 2026 Chukwudumeje Obieli. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
